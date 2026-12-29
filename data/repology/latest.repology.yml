@@ -2,10 +2,11 @@
   srcname: dtop
   binnames:
     - dtop
+    - dtop-debuginfo
   visiblename: dtop
-  version: 0.9.3
-  origversion: 0.9.3-alt1
-  status: outdated
+  version: 0.11.5
+  origversion: 0.11.5-alt1
+  status: newest
   summary: Terminal dashboard for Docker monitoring across multiple hosts with Dozzle integration.
   maintainers:
     - zerospirit@altlinux.org
@@ -17,8 +18,8 @@
   srcname: dtop-bin
   binname: dtop-bin
   visiblename: dtop-bin
-  version: 0.11.4
-  origversion: 0.11.4-1
+  version: 0.11.5
+  origversion: 0.11.5-1
   status: newest
   summary: Terminal dashboard for Docker
   maintainers:
@@ -28,7 +29,7 @@
 - repo: homebrew
   srcname: dtop
   visiblename: dtop
-  version: 0.11.4
+  version: 0.11.5
   origversion: null
   status: newest
   summary: Terminal dashboard for Docker monitoring across multiple hosts
@@ -66,9 +67,21 @@
   visiblename: dtop
   version: 0.11.4
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal dashboard for Docker monitoring across multiple hosts with Dozzle integration
   maintainers:
     - kristoffer.pbs@gmail.com
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: dtop-bin
+  binname: dtop-bin
+  visiblename: dtop-bin
+  version: 0.11.5
+  origversion: 0.11.5-1
+  status: newest
+  summary: Terminal dashboard for Docker
+  maintainers:
+    - dominiquini@aur
   licenses:
     - MIT
